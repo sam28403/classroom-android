@@ -12,7 +12,7 @@ android {
     namespace = "cc.samlab.classroom"
     compileSdk {
         version = release(37) {
-            minorApiLevel = 1
+            minorApiLevel = 2
         }
     }
 
@@ -41,6 +41,7 @@ android {
     buildFeatures {
         compose = true
     }
+    buildToolsVersion = "38.0.0 rc2"
 }
 
 dependencies {
